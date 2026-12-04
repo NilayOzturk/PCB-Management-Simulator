@@ -1,0 +1,227 @@
+[
+  {
+    "pid": 1,
+    "process_name": "P1",
+    "state": "NEW",
+    "cpu_burst_time": 2,
+    "priority": 2,
+    "arrival_time": 0,
+    "remaining_time": 2
+  },
+  {
+    "pid": 2,
+    "process_name": "P2",
+    "state": "NEW",
+    "cpu_burst_time": 1,
+    "priority": 1,
+    "arrival_time": 1,
+    "remaining_time": 1
+  },
+  {
+    "pid": 3,
+    "process_name": "P3",
+    "state": "NEW",
+    "cpu_burst_time": 2,
+    "priority": 4,
+    "arrival_time": 1,
+    "remaining_time": 2
+  },
+  {
+    "pid": 4,
+    "process_name": "P4",
+    "state": "NEW",
+    "cpu_burst_time": 3,
+    "priority": 1,
+    "arrival_time": 1,
+    "remaining_time": 3
+  },
+  {
+    "pid": 5,
+    "process_name": "P5",
+    "state": "NEW",
+    "cpu_burst_time": 2,
+    "priority": 3,
+    "arrival_time": 1,
+    "remaining_time": 2
+  },
+  {
+    "pid": 6,
+    "process_name": "P6",
+    "state": "NEW",
+    "cpu_burst_time": 3,
+    "priority": 3,
+    "arrival_time": 2,
+    "remaining_time": 3
+  },
+  {
+    "pid": 7,
+    "process_name": "P7",
+    "state": "NEW",
+    "cpu_burst_time": 4,
+    "priority": 1,
+    "arrival_time": 2,
+    "remaining_time": 4
+  },
+  {
+    "pid": 8,
+    "process_name": "P8",
+    "state": "NEW",
+    "cpu_burst_time": 4,
+    "priority": 1,
+    "arrival_time": 2,
+    "remaining_time": 4
+  },
+  {
+    "pid": 9,
+    "process_name": "P9",
+    "state": "NEW",
+    "cpu_burst_time": 2,
+    "priority": 1,
+    "arrival_time": 3,
+    "remaining_time": 2
+  },
+  {
+    "pid": 10,
+    "process_name": "P10",
+    "state": "NEW",
+    "cpu_burst_time": 4,
+    "priority": 3,
+    "arrival_time": 4,
+    "remaining_time": 4
+  },
+  {
+    "pid": 11,
+    "process_name": "P11",
+    "state": "NEW",
+    "cpu_burst_time": 3,
+    "priority": 1,
+    "arrival_time": 5,
+    "remaining_time": 3
+  },
+  {
+    "pid": 12,
+    "process_name": "P12",
+    "state": "NEW",
+    "cpu_burst_time": 2,
+    "priority": 4,
+    "arrival_time": 5,
+    "remaining_time": 2
+  },
+  {
+    "pid": 13,
+    "process_name": "P13",
+    "state": "NEW",
+    "cpu_burst_time": 2,
+    "priority": 4,
+    "arrival_time": 6,
+    "remaining_time": 2
+  },
+  {
+    "pid": 14,
+    "process_name": "P14",
+    "state": "NEW",
+    "cpu_burst_time": 2,
+    "priority": 2,
+    "arrival_time": 6,
+    "remaining_time": 2
+  },
+  {
+    "pid": 15,
+    "process_name": "P15",
+    "state": "NEW",
+    "cpu_burst_time": 4,
+    "priority": 2,
+    "arrival_time": 8,
+    "remaining_time": 4
+  },
+  {
+    "pid": 16,
+    "process_name": "P16",
+    "state": "NEW",
+    "cpu_burst_time": 4,
+    "priority": 4,
+    "arrival_time": 9,
+    "remaining_time": 4
+  },
+  {
+    "pid": 17,
+    "process_name": "P17",
+    "state": "NEW",
+    "cpu_burst_time": 4,
+    "priority": 1,
+    "arrival_time": 11,
+    "remaining_time": 4
+  },
+  {
+    "pid": 18,
+    "process_name": "P18",
+    "state": "NEW",
+    "cpu_burst_time": 4,
+    "priority": 1,
+    "arrival_time": 12,
+    "remaining_time": 4
+  },
+  {
+    "pid": 19,
+    "process_name": "P19",
+    "state": "NEW",
+    "cpu_burst_time": 2,
+    "priority": 3,
+    "arrival_time": 14,
+    "remaining_time": 2
+  },
+  {
+    "pid": 20,
+    "process_name": "P20",
+    "state": "NEW",
+    "cpu_burst_time": 4,
+    "priority": 1,
+    "arrival_time": 15,
+    "remaining_time": 4
+  },
+  {
+    "pid": 21,
+    "process_name": "P21",
+    "state": "NEW",
+    "cpu_burst_time": 3,
+    "priority": 4,
+    "arrival_time": 16,
+    "remaining_time": 3
+  },
+  {
+    "pid": 22,
+    "process_name": "P22",
+    "state": "NEW",
+    "cpu_burst_time": 2,
+    "priority": 4,
+    "arrival_time": 18,
+    "remaining_time": 2
+  },
+  {
+    "pid": 23,
+    "process_name": "P23",
+    "state": "NEW",
+    "cpu_burst_time": 3,
+    "priority": 3,
+    "arrival_time": 22,
+    "remaining_time": 3
+  },
+  {
+    "pid": 24,
+    "process_name": "P24",
+    "state": "NEW",
+    "cpu_burst_time": 2,
+    "priority": 4,
+    "arrival_time": 23,
+    "remaining_time": 2
+  },
+  {
+    "pid": 25,
+    "process_name": "P25",
+    "state": "NEW",
+    "cpu_burst_time": 2,
+    "priority": 2,
+    "arrival_time": 24,
+    "remaining_time": 2
+  }
+]
