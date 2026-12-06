@@ -1,0 +1,86 @@
+
+# Member 2 - Process Management and Simulation
+
+## 1. Process State Transition
+
+The Process State Transition module controls the movement of processes between different states.
+
+The supported process states are:
+
+- NEW
+- READY
+- RUNNING
+- WAITING
+- TERMINATED
+
+Only valid state transitions are allowed. For example, a process can move from NEW to READY and from READY to RUNNING. Invalid transitions raise a ValueError.
+
+## 2. Ready Queue (FIFO)
+
+The Ready Queue manages processes waiting for CPU execution.
+
+It uses Python's deque data structure and follows the First In, First Out (FIFO) principle.
+
+The queue supports the following operations:
+
+- Enqueue: Adds a process to the queue.
+- Dequeue: Removes and returns the first process.
+- Peek: Returns the first process without removing it.
+- is_empty: Checks whether the queue is empty.
+- size: Returns the number of processes.
+- contains: Checks whether a process exists in the queue.
+- clear: Removes all processes from the queue.
+
+Duplicate process IDs are prevented.
+
+## 3. Simulation Engine
+
+The Simulation Engine executes processes using FIFO scheduling.
+
+It manages the Ready Queue, process state transitions, execution order, and simulation time.
+
+During simulation:
+
+1. Processes are sorted by arrival time.
+2. Eligible processes are added to the Ready Queue.
+3. The first process in the queue is selected.
+4. Its state changes to RUNNING.
+5. The process executes for its remaining CPU burst time.
+6. Its remaining time becomes zero.
+7. Its state changes to TERMINATED.
+
+NEW and WAITING processes are moved to READY when they become eligible for execution.
+
+## 4. Testing
+
+The project was tested using Python's unittest framework.
+
+A total of 36 tests were executed successfully.
+
+The tests cover:
+
+- Dataset conversion
+- PCB validation
+- Process state transitions
+- Ready Queue operations
+- Simulation Engine behavior
+
+All 36 tests passed successfully.
+
+## 5. Simulation Results
+
+The graphical interface was tested with four processes.
+
+| Metric | Result |
+|---|---|
+| Completed Processes | 4 |
+| Total CPU Time | 27 |
+| Execution Order | 101, 102, 103, 104 |
+
+The simulation completed all four processes successfully.
+
+## 6. Conclusion
+
+The Process State Transition, Ready Queue, and Simulation Engine modules were implemented and tested successfully.
+
+The simulation integrates process management and FIFO scheduling to demonstrate basic operating system process execution.
