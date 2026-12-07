@@ -7,3 +7,5 @@ venv/
 !.env.example
 backups/
 tmp/
+__pycache__/
+*.py[cod]
